@@ -85,31 +85,11 @@
             "link_label": "",
             "link": ""
           }
-        },
-        "column_cKncED": {
-          "type": "column",
-          "settings": {
-            "title": "Column",
-            "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
-            "link_label": "",
-            "link": ""
-          }
-        },
-        "column_XeTYxf": {
-          "type": "column",
-          "settings": {
-            "title": "Column",
-            "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
-            "link_label": "",
-            "link": ""
-          }
         }
       },
       "block_order": [
         "column_3QrWed",
-        "column_VUUfaK",
-        "column_cKncED",
-        "column_XeTYxf"
+        "column_VUUfaK"
       ],
       "settings": {
         "title": "<strong>James Beard Award winning cookbook written by the founder of Cooking with Koji - Yoko Nakazawa</strong>",
