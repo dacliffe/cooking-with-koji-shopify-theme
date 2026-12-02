@@ -145,10 +145,10 @@
         "button_pjxPYX": {
           "type": "button",
           "settings": {
-            "button_label": "Order now for a signed book",
+            "button_label": "Order now",
             "button_link": "shopify://products/the-japanese-art-of-pickling-fermenting-signed-copy",
             "button_style_secondary": false,
-            "button_label_2": "Order Christmas limited edition",
+            "button_label_2": "Order Festive Furoshiki-Wrapped Book",
             "button_link_2": "shopify://products/the-japanese-art-of-pickling-fermenting-furoshiki-christmas-edition",
             "button_style_secondary_2": false
           }
@@ -161,7 +161,7 @@
       "settings": {
         "desktop_content_position": "center",
         "content_alignment": "center",
-        "color_scheme": "",
+        "color_scheme": "scheme-1",
         "full_width": true,
         "padding_top": 40,
         "padding_bottom": 20
