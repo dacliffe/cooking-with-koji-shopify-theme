@@ -79,7 +79,7 @@
         "column_VUUfaK": {
           "type": "column",
           "settings": {
-            "image": "shopify://shop_images/IMG_4454.jpg",
+            "image": "shopify://shop_images/IMG_4041.jpg",
             "title": "",
             "text": "",
             "link_label": "",
@@ -92,7 +92,7 @@
         "column_VUUfaK"
       ],
       "settings": {
-        "title": "<strong>Yoko's debut cookbook! It's all about Japanese pickles</strong>",
+        "title": "<strong>James Beard Award winning cookbook written by the founder of Cooking with Koji - Yoko Nakazawa</strong>",
         "heading_size": "h2",
         "image_width": "full",
         "image_ratio": "portrait",
@@ -148,8 +148,8 @@
             "button_label": "Order now for a signed book",
             "button_link": "shopify://products/the-japanese-art-of-pickling-fermenting-signed-copy",
             "button_style_secondary": false,
-            "button_label_2": "",
-            "button_link_2": "",
+            "button_label_2": "Order Christmas limited edition",
+            "button_link_2": "shopify://products/the-japanese-art-of-pickling-fermenting-furoshiki-christmas-edition",
             "button_style_secondary_2": false
           }
         }
