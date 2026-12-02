@@ -610,7 +610,7 @@
         "column_gtNBBt": {
           "type": "column",
           "settings": {
-            "image": "shopify://shop_images/Pngtree_sustainability_line_icon_9012715.png",
+            "image": "shopify://shop_images/miso-no-border-07f300af_1bb9b7cc-bdd5-4271-90a5-9a1590733afc.webp",
             "title": "<strong>Handcrafted with Care & Love</strong>",
             "text": "<p>Made in small batches with time, patience and love.</p>",
             "link_label": "",
@@ -631,12 +631,12 @@
         "title": "",
         "heading_size": "h1",
         "image_width": "third",
-        "image_ratio": "square",
+        "image_ratio": "adapt",
         "button_label": "",
         "button_link": "",
         "columns_desktop": 4,
         "column_alignment": "center",
-        "background_style": "none",
+        "background_style": "primary",
         "color_scheme": "scheme-1",
         "columns_mobile": "1",
         "swipe_on_mobile": true,
