@@ -587,26 +587,6 @@
             "link": ""
           }
         },
-        "column_gCcBNW": {
-          "type": "column",
-          "settings": {
-            "image": "shopify://shop_images/Screen_Shot_2025-07-08_at_10.54.13_am.png",
-            "title": "<strong>Thoughtful Gifting</strong>",
-            "text": "<p>Make your gift extra special with traditional Japanese furoshiki wrapping</p>",
-            "link_label": "",
-            "link": ""
-          }
-        },
-        "column_GXQD8L": {
-          "type": "column",
-          "settings": {
-            "image": "shopify://shop_images/2.png",
-            "title": "<strong>Quality Australian Ingredients</strong>",
-            "text": "<p>Using Australian-grown and organic ingredients wherever possible</p>",
-            "link_label": "",
-            "link": ""
-          }
-        },
         "column_gtNBBt": {
           "type": "column",
           "settings": {
@@ -616,13 +596,33 @@
             "link_label": "",
             "link": ""
           }
+        },
+        "column_GXQD8L": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/australia-transparent-5e1fba04_124e752c-6261-4ccd-aaae-1966f1d5f766.webp",
+            "title": "<strong>Quality Australian Ingredients</strong>",
+            "text": "<p>Using Australian-grown and organic ingredients wherever possible</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_gCcBNW": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Screen_Shot_2025-07-08_at_10.54.13_am.png",
+            "title": "<strong>Thoughtful Gifting</strong>",
+            "text": "<p>Make your gift extra special with traditional Japanese furoshiki wrapping</p>",
+            "link_label": "",
+            "link": ""
+          }
         }
       },
       "block_order": [
         "column_Jhq34n",
-        "column_gCcBNW",
+        "column_gtNBBt",
         "column_GXQD8L",
-        "column_gtNBBt"
+        "column_gCcBNW"
       ],
       "custom_css": [
         ".multicolumn:not(.background-none) .multicolumn-card {background: #ffe53a; height: 100%; box-shadow: 0px 0px 12px #b17d08;"
