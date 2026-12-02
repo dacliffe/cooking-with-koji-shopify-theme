@@ -51,6 +51,12 @@
             "custom_liquid": "<style>.custom-checkbox:hover.custom-checkbox:after,.custom-checkbox:after{box-shadow:none}.custom-checkbox{align-items: center}</style>\n<div class=\"field custom-checkbox\"> \n    <input type=\"checkbox\" name=\"properties[Gift Wrapping]\"form=\"{{ 'product-form-' | append: section.id }}\" value=\"Yes\" id=\"gift-wrapping\">\n    <label style=\"margin-left: 5px;margin-bottom: 0;\" class=\"form__label\" for=\"gift-wrapping\">Gift Wrapping</label><br>\n</div>"
           }
         },
+        "custom_liquid_jVeatm": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "test<style>.custom-checkbox:hover.custom-checkbox:after,.custom-checkbox:after{box-shadow:none}.custom-checkbox{align-items: center}</style>\n<div class=\"field custom-checkbox\"> \n    <input type=\"checkbox\" name=\"properties[Gift Wrapping]\"form=\"{{ 'product-form-' | append: section.id }}\" value=\"Yes\" id=\"gift-wrapping\">\n    <label style=\"margin-left: 5px;margin-bottom: 0;\" class=\"form__label\" for=\"gift-wrapping\">Gift Wrapping</label><br>\n</div>"
+          }
+        },
         "buy_buttons": {
           "type": "buy_buttons",
           "settings": {
@@ -95,6 +101,7 @@
         "quantity_selector",
         "custom_liquid_QFwq4q",
         "custom_liquid_9kX8ft",
+        "custom_liquid_jVeatm",
         "buy_buttons",
         "description",
         "collapsible_tab_9y63wa",
