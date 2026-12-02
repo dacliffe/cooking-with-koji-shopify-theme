@@ -581,8 +581,8 @@
           "type": "column",
           "settings": {
             "image": "shopify://shop_images/4.png",
-            "title": "<strong>Female Micro Business</strong>",
-            "text": "<h6>Thank you for supporting the migrant female micro business. Your support means a lot to me. </h6>",
+            "title": "<strong>Small & Independent</strong>",
+            "text": "<p>A one-woman business run by a Japanese migrant,&nbsp;<br/>proudly based in regional Victoria, Australia.</p>",
             "link_label": "",
             "link": ""
           }
@@ -591,8 +591,8 @@
           "type": "column",
           "settings": {
             "image": "shopify://shop_images/Screen_Shot_2025-07-08_at_10.54.13_am.png",
-            "title": "<strong>Furoshiki Gift wrapping </strong>",
-            "text": "<h6>When you purchase Furoshiki cloth, I can gift wrapping with the Furoshiki cloth.Please click \"gift wrapping\" and put it into the shopping cart. </h6>",
+            "title": "<strong>Thoughtful Gifting</strong>",
+            "text": "<p>Make your gift extra special with traditional Japanese furoshiki wrapping</p>",
             "link_label": "",
             "link": ""
           }
@@ -601,8 +601,8 @@
           "type": "column",
           "settings": {
             "image": "shopify://shop_images/2.png",
-            "title": "<strong>Message card</strong>",
-            "text": "<h6>If you want to include a message with the gift, I can include the message card with no cost. Please leave the personalised message in the \"message card\" and put it into the shopping cart.</h6>",
+            "title": "<strong>Quality Australian Ingredients</strong>",
+            "text": "<p>Using Australian-grown and organic ingredients wherever possible</p>",
             "link_label": "",
             "link": ""
           }
@@ -611,8 +611,8 @@
           "type": "column",
           "settings": {
             "image": "shopify://shop_images/Pngtree_sustainability_line_icon_9012715.png",
-            "title": "<strong>Sustainable</strong>",
-            "text": "<h6>Each item is carefully handcrafted with sustainably grown Australian organic ingredients, using traditional methods in small batches, in natural environment.<br/>Using recycle packaging as much as possible to post. </h6>",
+            "title": "<strong>Handcrafted with Care & Love</strong>",
+            "text": "<p>Made in small batches with time, patience and love.</p>",
             "link_label": "",
             "link": ""
           }
