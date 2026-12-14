@@ -14,13 +14,6 @@
     "announcement-bar": {
       "type": "announcement-bar",
       "blocks": {
-        "announcement_xwdD3X": {
-          "type": "announcement",
-          "settings": {
-            "text": "",
-            "link": ""
-          }
-        },
         "announcement_df476A": {
           "type": "announcement",
           "settings": {
@@ -58,7 +51,6 @@
         }
       },
       "block_order": [
-        "announcement_xwdD3X",
         "announcement_df476A",
         "announcement_VyRWEA",
         "announcement_nmeVmx",
